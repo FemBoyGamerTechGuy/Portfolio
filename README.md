@@ -32,6 +32,11 @@ Every push to `main` runs two GitHub Actions workflows:
 2. **deploy** — runs the same checks, then publishes the site with
    `actions/deploy-pages`.
 
+> One-time setup note: GitHub does not let a workflow create the Pages site
+> itself, so the very first time, open **Settings → Pages → Build and
+> deployment → Source** and pick **GitHub Actions**. Every deploy after that
+> is automatic on push to `main`.
+
 ## Local preview
 
 No tooling needed:
