@@ -484,6 +484,14 @@ h2 {
 .steps li strong { display: block; color: var(--text); font-size: .98rem; margin-bottom: .15rem; }
 
 /* ---------- skills ---------- */
+.skill-group-title {
+  margin: 1.6rem 0 .7rem;
+  font-family: var(--font-mono);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
 .skill-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));

@@ -138,7 +138,7 @@
               <span class="chip chip-ok">Aproape gata · în pauză</span></li>
             <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
               <span class="repo-desc">Motor de wallpaper animat în C pur cu propriul format de scene .rev — scene interactive pe desktop, protocolul X11/Wayland scris de mână.</span>
-              <span class="chip chip-ok">v0.1.0 lansat</span></li>
+              <span class="chip chip-dev">În dezvoltare (în refacere)</span></li>
             <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Vantage">Vantage</a>
               <span class="repo-desc">Mediu desktop Linux în C pur: compozitor Wayland nativ plus backend X11, manager de ferestre, panou și setări proprii — fără systemd sau D-Bus obligatoriu.</span>
               <span class="chip chip-dev">În dezvoltare</span></li>
@@ -282,14 +282,15 @@
           </article>
           <article class="card">
             <h3><a href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
-              <span class="chip chip-ok">v0.1.0 lansat</span></h3>
+              <span class="chip chip-dev">În dezvoltare (în refacere)</span></h3>
             <p>
-              Un motor de wallpaper animat și interactiv în C pur — și prima mea lansare
-              publică. Ferestre reale pe desktop, în spatele icoanelor, scene la frame rate
-              complet într-un format .rev editabil de mână, un lanț de randare de la Vulkan
-              compute până la propriul motor pe CPU — și o listă de dependențe de unu: totul,
-              de la protocolul fir X11/Wayland până la codec-ul PNG, e construit înăuntru.
-              Există pachete pentru Debian, Ubuntu, Fedora, RHEL, Arch, Alpine și Void.
+              Un motor de wallpaper animat și interactiv în C pur: deschide ferestre reale
+              pe desktop, în spatele icoanelor, și randează scene interactive la frame rate
+              complet. Scenele sunt fișiere .rev editabile de mână, lanțul de randare merge
+              de la Vulkan compute până la propriul motor pe CPU, iar totul, de la protocolul
+              fir X11/Wayland până la codec-ul PNG, e construit înăuntru, de mână. Nu e
+              stabil și nu e gata — vechiul tag v0.1.0 a fost grabnic, iar motorul e în plină
+              refacere.
             </p>
             <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Citește README-ul</a></p>
           </article>
@@ -329,12 +330,13 @@
 
     <section id="skills" aria-labelledby="skills-title">
       <div class="container">
-        <p class="kicker">/* skills I have actually used */</p>
-        <h2 id="skills-title">Competențe pe care le-am folosit cu adevărat</h2>
+        <p class="kicker">/* limbaje și competențe */</p>
+        <h2 id="skills-title">Limbaje și competențe</h2>
         <p class="section-lede">
-          Nicio competență de pe pagina asta nu e aspirațională — fiecare indică repourile
-          publice în care a fost folosită.
+          Două liste cinstite: ce folosesc direct în propriile proiecte publice și cu ce
+          pot lucra când un proiect cere.
         </p>
+        <h3 class="skill-group-title">Folosite direct în proiectele mele</h3>
         <ul class="skill-grid">
           <li><span class="skill-name">C</span>
             <span class="skill-evidence">Limbajul de bază din FDK, Reverie-Engine, Vantage, Eventide, Rivulet, Aqueduct, UNI și Dead Arrival.</span></li>
@@ -347,10 +349,27 @@
           <li><span class="skill-name">Wayland &amp; Xorg</span>
             <span class="skill-evidence">Protocolul X11/Wayland scris de mână (Reverie), compozitoare Wayland native (Vantage, LumenWM), integrare XWayland.</span></li>
           <li><span class="skill-name">Git &amp; GitHub</span>
-            <span class="skill-evidence">Cinci organizații, lansări cu pachete cross-distro, CI bazat pe Actions.</span></li>
-          <li><span class="skill-name">Python</span>
-            <span class="skill-evidence">Unelte în repouri: generatoare de asseturi, sonde de wire-format, GUI-ul de configurare al dotfiles.</span></li>
+            <span class="skill-evidence">Cinci organizații cu repouri publice, CI bazat pe Actions și taguri de versiuni.</span></li>
         </ul>
+        <h3 class="skill-group-title">Cu ce pot lucra</h3>
+        <ul class="skill-grid">
+          <li><span class="skill-name">C++</span></li>
+          <li><span class="skill-name">TypeScript</span></li>
+          <li><span class="skill-name">Java</span></li>
+          <li><span class="skill-name">Node.js</span></li>
+          <li><span class="skill-name">Go</span></li>
+          <li><span class="skill-name">Python</span>
+            <span class="skill-evidence">Folosit și direct în repourile mele: generatoare de asseturi, sonde de wire-format, GUI-ul de configurare al dotfiles.</span></li>
+          <li><span class="skill-name">React</span></li>
+          <li><span class="skill-name">Alte limbaje &amp; framework-uri populare</span>
+            <span class="skill-evidence">Ce cere proiectul — același proces: cerințe, verificare, testare, depanare.</span></li>
+        </ul>
+        <p>
+          Cu agenți de programare cu AI pot lucra în orice limbaj popular: scriu
+          cerințele, agentul schițează codul, iar apoi verific, testez și depanez
+          rezultatul înainte să-l declar stabil. Nu sunt expert în niciunul dintre
+          aceste limbaje — bucla de mai sus e cea care face rezultatul de încredere.
+        </p>
       </div>
     </section>
 

@@ -137,7 +137,7 @@
               <span class="chip chip-ok">Mostly finished · on pause</span></li>
             <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
               <span class="repo-desc">Animated wallpaper engine in raw C with its own .rev scene format — interactive desktop scenes, hand-written X11/Wayland wire protocol.</span>
-              <span class="chip chip-ok">v0.1.0 released</span></li>
+              <span class="chip chip-dev">In development (being reworked)</span></li>
             <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Vantage">Vantage</a>
               <span class="repo-desc">Raw-C Linux desktop environment: native Wayland compositor plus X11 backend, its own window manager, panel and settings — no systemd or D-Bus required.</span>
               <span class="chip chip-dev">In development</span></li>
@@ -279,14 +279,14 @@
           </article>
           <article class="card">
             <h3><a href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
-              <span class="chip chip-ok">v0.1.0 released</span></h3>
+              <span class="chip chip-dev">In development (being reworked)</span></h3>
             <p>
-              An animated, interactive wallpaper engine in raw C, and my first public
-              release. Real desktop windows behind your icons, full-frame-rate scenes in a
-              hand-editable .rev format, a renderer chain from Vulkan compute down to its
-              own CPU engine — and a dependency list of one: everything from the X11/Wayland
-              wire protocol to the PNG codec is built in. Packages exist for Debian, Ubuntu,
-              Fedora, RHEL, Arch, Alpine and Void.
+              An animated, interactive wallpaper engine in raw C: it opens real desktop
+              windows behind your icons and renders interactive scenes into them at full
+              frame rate. Scenes are hand-editable .rev files, the renderer chain runs from
+              Vulkan compute down to its own CPU engine, and everything from the X11/Wayland
+              wire protocol to the PNG codec is built in by hand. It is neither stable nor
+              finished — the old v0.1.0 tag was rushed, and the engine is being reworked.
             </p>
             <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Read the README</a></p>
           </article>
@@ -325,12 +325,13 @@
 
     <section id="skills" aria-labelledby="skills-title">
       <div class="container">
-        <p class="kicker">/* skills I have actually used */</p>
-        <h2 id="skills-title">Skills I have actually used</h2>
+        <p class="kicker">/* languages and skills */</p>
+        <h2 id="skills-title">Languages and skills</h2>
         <p class="section-lede">
-          No skill on this page is aspirational — each one points at the public repos it
-          was used in.
+          Two honest lists: what I use hands-on in my own public projects, and what I
+          can work with when a project calls for it.
         </p>
+        <h3 class="skill-group-title">Hands-on in my projects</h3>
         <ul class="skill-grid">
           <li><span class="skill-name">C</span>
             <span class="skill-evidence">The core language of FDK, Reverie-Engine, Vantage, Eventide, Rivulet, Aqueduct, UNI and Dead Arrival.</span></li>
@@ -343,10 +344,27 @@
           <li><span class="skill-name">Wayland &amp; Xorg</span>
             <span class="skill-evidence">Hand-written X11/Wayland wire protocol (Reverie), native Wayland compositors (Vantage, LumenWM), XWayland integration.</span></li>
           <li><span class="skill-name">Git &amp; GitHub</span>
-            <span class="skill-evidence">Five organizations, releases with cross-distro packages, Actions-based CI.</span></li>
-          <li><span class="skill-name">Python</span>
-            <span class="skill-evidence">Tooling across the repos: asset generators, wire-format probes, the dotfiles setup GUI.</span></li>
+            <span class="skill-evidence">Five organizations with public repos, Actions-based CI and tagged version history.</span></li>
         </ul>
+        <h3 class="skill-group-title">I can work with</h3>
+        <ul class="skill-grid">
+          <li><span class="skill-name">C++</span></li>
+          <li><span class="skill-name">TypeScript</span></li>
+          <li><span class="skill-name">Java</span></li>
+          <li><span class="skill-name">Node.js</span></li>
+          <li><span class="skill-name">Go</span></li>
+          <li><span class="skill-name">Python</span>
+            <span class="skill-evidence">Also used hands-on in my repos: asset generators, wire-format probes, the dotfiles setup GUI.</span></li>
+          <li><span class="skill-name">React</span></li>
+          <li><span class="skill-name">Other popular languages &amp; frameworks</span>
+            <span class="skill-evidence">Whatever a project calls for — same process: requirements, review, test, debug.</span></li>
+        </ul>
+        <p>
+          With AI coding agents I can work in any popular language: I write the
+          requirements, the agent drafts the code, and I review, test and debug the
+          result before anything is called stable. I am not an expert in any of these
+          languages — the loop above is what makes the result trustworthy.
+        </p>
       </div>
     </section>
 
