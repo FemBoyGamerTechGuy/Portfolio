@@ -1,0 +1,29 @@
+name: Check site
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate HTML, internal links and anchors
+        run: python scripts/check_site.py
+
+      - name: Check external links (best effort, warnings only)
+        run: python scripts/check_site.py --external
+        continue-on-error: true

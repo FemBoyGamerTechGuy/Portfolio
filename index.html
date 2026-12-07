@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FemBoyGamerTechGuy — junior developer (Romania)</title>
+  <meta name="description" content="FemBoyGamerTechGuy — a junior developer in Romania building Linux desktop software in C and Rust, looking for remote junior roles in web, backend or systems.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f6fb" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="ro" href="ro/">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#top">FemBoyGamerTechGuy</a>
+      <nav class="site-nav" aria-label="Site sections">
+        <ul>
+          <li><a href="#work">In progress</a></li>
+          <li><a href="#orgs">Organizations</a></li>
+          <li><a href="#projects">Featured</a></li>
+          <li><a href="#ai">How I work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="controls">
+        <a class="lang-link" href="ro/" lang="ro" hreflang="ro" aria-label="Comută la versiunea în română">RO</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero-prompt">~ $ ./build_portfolio --open-to-work<span class="caret" aria-hidden="true"></span></p>
+        <h1 id="hero-title">FemBoyGamerTechGuy</h1>
+        <p class="lede">
+          Junior developer based in Romania, looking for remote junior roles in web,
+          backend or systems work. I build Linux desktop software in C and Rust, and I am
+          very good at building software with AI coding agents: I write the requirements,
+          then review, test and debug everything the agents produce before I call any of
+          it stable. That process is how software across my five GitHub organizations got
+          built.
+        </p>
+        <ul class="hero-badges">
+          <li class="badge"><span class="dot dot-blue" aria-hidden="true"></span>Romania</li>
+          <li class="badge"><span class="dot" aria-hidden="true"></span>Open to remote junior roles</li>
+          <li class="badge"><span class="dot dot-accent" aria-hidden="true"></span>C · Rust · Linux</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="mailto:FemBoyGamerTechGuyWork1@proton.me">Email me</a>
+          <a class="btn btn-ghost" href="https://github.com/FemBoyGamerTechGuy">GitHub profile ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <div class="container">
+        <p class="kicker">/* currently working on */</p>
+        <h2 id="work-title">What I am working on right now</h2>
+        <p class="section-lede">
+          Two public projects, both under active development. Neither is finished, and
+          neither is called stable yet — exactly as it should be.
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/FDK">FDK</a>
+              <span class="chip chip-dev">In development</span></h3>
+            <p>
+              The Faded Dream Toolkit: a native GUI toolkit for Linux desktops, written in
+              raw C as a from-scratch alternative to GTK and Qt. One library, minimal
+              dependencies — on X11 it needs only <code>libX11</code>, on Wayland it
+              runtime-loads <code>libwayland-client</code>. Windows, an event loop and a CPU
+              2D renderer already work, with runnable examples covering text, clipboard,
+              theming, internationalization and accessibility.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/FDK">View the repo</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">UNI — Universal-Installer</a>
+              <span class="chip chip-dev">In development</span></h3>
+            <p>
+              My universal Linux installer: a Calamares-style, distro-neutral GTK4 wizard
+              that aims to install Fedora, Debian, Arch, Artix, Devuan and Void from a
+              single ISO, pulling packages from each distro's own mirrors at install time.
+              A fullscreen guided flow, a BIOS+UEFI hybrid ISO build script, and unattended
+              installs from an exported config file.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">View the repo</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="orgs" aria-labelledby="orgs-title">
+      <div class="container">
+        <p class="kicker">/* five github organizations */</p>
+        <h2 id="orgs-title">My five GitHub organizations</h2>
+        <p class="section-lede">
+          Every repo below is public today, and every status is the honest one. Where a
+          project is a plan or a placeholder, it says so.
+        </p>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/orgs/Faded-Dream-Project/repositories">Faded Dream Project</a></h3>
+            <span class="org-role">my main org — Linux desktop software in C and Rust</span>
+          </div>
+          <p class="org-desc">Nine public repositories, from a GUI toolkit to a desktop environment.</p>
+          <ul class="repo-list">
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/FDK">FDK</a>
+              <span class="repo-desc">Native GUI toolkit for Linux desktops in raw C — no GTK, no Qt. One library with minimal dependencies; X11 and Wayland backends.</span>
+              <span class="chip chip-dev">In development</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/VoidDream">VoidDream</a>
+              <span class="repo-desc">Keyboard-driven TUI file manager in Rust with Ratatui: three panes, tabs, fuzzy search, previews, 21 themes, 12 languages.</span>
+              <span class="chip chip-ok">Mostly finished · on pause</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
+              <span class="repo-desc">Animated wallpaper engine in raw C with its own .rev scene format — interactive desktop scenes, hand-written X11/Wayland wire protocol.</span>
+              <span class="chip chip-ok">v0.1.0 released</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Vantage">Vantage</a>
+              <span class="repo-desc">Raw-C Linux desktop environment: native Wayland compositor plus X11 backend, its own window manager, panel and settings — no systemd or D-Bus required.</span>
+              <span class="chip chip-dev">In development</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Eventide">Eventide</a>
+              <span class="repo-desc">Customizable status bar for Wayland and Xorg/XLibre in C, built on FDK — one config file plus a plugin system with dropdown menus.</span>
+              <span class="chip chip-early">Early stage</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/LumenWM">LumenWM</a>
+              <span class="repo-desc">Tiling and floating Wayland compositor in Rust, built on Smithay, configured from a single TOML file.</span>
+              <span class="chip chip-early">Early development</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Orchard">Orchard</a>
+              <span class="repo-desc">A desktop environment made by users, for users — the repo is a placeholder for now, nothing has landed yet.</span>
+              <span class="chip chip-plan">Planned</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Faded-Dream-dotfiles">Faded-Dream-dotfiles</a>
+              <span class="repo-desc">Polished, modular Hyprland configuration tested on Arch and Artix with a first-run setup GUI — usable daily today, a big rework in progress.</span>
+              <span class="chip chip-dev">Rework in progress</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/NovaDream">NovaDream</a>
+              <span class="repo-desc">Game launcher for Linux in Rust and GTK4: unified library across Epic, GOG, Steam, Itch.io and local games, Wine/Proton support, system tray.</span>
+              <span class="chip chip-dev">In development</span></li>
+          </ul>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Faded-Dream-AI-Project">Faded Dream AI Project</a></h3>
+            <span class="org-role">large models on small hardware</span>
+          </div>
+          <p class="org-desc">C engines that stream LLM memory layer by layer so giant models can run and train on machines that were never meant for them.</p>
+          <ul class="repo-list">
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-AI-Project/Rivulet">Rivulet</a>
+              <span class="repo-desc">Inference engine in pure C17: streams GGUF model weights layer by layer through a small RAM/VRAM budget so huge models fit in a few hundred MiB. Verified against llama.cpp; MIT.</span>
+              <span class="chip chip-dev">In development</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-AI-Project/Aqueduct">Aqueduct</a>
+              <span class="repo-desc">Training, fine-tuning and RL in pure C99 with Vulkan compute: streams weights, gradients and optimizer state layer by layer through a small budget. No CUDA, no vendor lock-in; MIT.</span>
+              <span class="chip chip-dev">In development</span></li>
+          </ul>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Faded-Dream-Games-Project">Faded Dream Games Project</a></h3>
+            <span class="org-role">games, no engine, no wrappers</span>
+          </div>
+          <p class="org-desc">Games written the hard way — plain C against small, honest libraries.</p>
+          <ul class="repo-list">
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Games-Project/Dead-Arrival">Dead Arrival</a>
+              <span class="repo-desc">Round-based zombie survival FPS in plain C99 with raylib: data-driven maps and weapons, BFS-pathfinding hordes, procedural assets; MIT.</span>
+              <span class="chip chip-dev">In development</span></li>
+          </ul>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Faded-Dream-OS-Project">Faded Dream OS Project</a></h3>
+            <span class="org-role">the long-term goal</span>
+          </div>
+          <p class="org-desc">
+            No public repositories yet — this one is early stage and planned. The goal is a
+            complete operating system built from scratch: its own kernel, its own core
+            utilities, everything else too, so the whole OS is my own work. I am saying it
+            honestly: nothing exists to download today. It is the summit I am aiming at.
+          </p>
+          <p class="org-empty"><span class="chip chip-plan">Planned</span>&nbsp; no public repos yet</p>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Okular-Project">Okular Project</a></h3>
+            <span class="org-role">a language to be built</span>
+          </div>
+          <p class="org-desc">
+            Early stage / planned. Okular is a programming language I intend to build — the
+            organization exists, the repositories do not yet. When the design starts, this
+            is where it will land.
+          </p>
+          <p class="org-empty"><span class="chip chip-plan">Planned</span>&nbsp; no public repos yet</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="kicker">/* featured work */</p>
+        <h2 id="projects-title">Featured projects</h2>
+        <p class="section-lede">
+          A closer look at five of them. Descriptions come from each project's own README,
+          and the status chips say exactly where each one stands.
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/FDK">FDK</a>
+              <span class="chip chip-dev">In development</span></h3>
+            <p>
+              A GUI toolkit for apps and software, built with minimal dependencies. FDK is
+              one plain C library: open a window, react to input and render a UI on X11 and
+              Wayland today, with Windows and macOS planned as the last platforms. The
+              design rule: link FDK and your app works — no dependency avalanche, no GTK,
+              no Qt. Its examples already cover text rendering, clipboard, cursors, a
+              widget gallery, input methods, internationalization and accessibility.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/FDK">Read the README</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">UNI</a>
+              <span class="chip chip-dev">In development</span></h3>
+            <p>
+              A universal Linux installer in C and GTK4. One wizard, one ISO, six target
+              distros — Fedora, Debian, Arch, Artix, Devuan and Void — with packages
+              pulled from each distro's own mirrors at install time. Firmware-aware
+              bootloader choices, thirteen desktop environments with RAM estimates,
+              distro-aware optional repositories, and an unattended CLI that replays an
+              exported config.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">Read the README</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/VoidDream">VoidDream</a>
+              <span class="chip chip-ok">Mostly finished · on pause</span></h3>
+            <p>
+              A keyboard-driven TUI file manager in Rust with Ratatui. Three-pane layout,
+              multi-tab navigation, fuzzy search with live results, image and video
+              previews, native archive extraction, a drive and phone manager, 21 built-in
+              themes and 12 UI languages. Development is temporarily on pause while the
+              bigger FDK and UNI get my focus — bug fixes still land.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/VoidDream">Read the README</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-AI-Project/Rivulet">Rivulet</a>
+              <span class="chip chip-dev">In development</span></h3>
+            <p>
+              An inference engine for machines that shouldn't be able to run modern large
+              models, but can. Instead of loading a whole model into memory, Rivulet
+              streams GGUF weights layer by layer through a small budget, so a 0.5B model
+              runs in a few hundred MiB of RAM — its README reports a 418 MiB peak RSS
+              with a one-layer resident ring, verified against llama.cpp as the reference
+              oracle. Pure C17, optional Vulkan offload, MIT licensed.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-AI-Project/Rivulet">Read the README</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
+              <span class="chip chip-ok">v0.1.0 released</span></h3>
+            <p>
+              An animated, interactive wallpaper engine in raw C, and my first public
+              release. Real desktop windows behind your icons, full-frame-rate scenes in a
+              hand-editable .rev format, a renderer chain from Vulkan compute down to its
+              own CPU engine — and a dependency list of one: everything from the X11/Wayland
+              wire protocol to the PNG codec is built in. Packages exist for Debian, Ubuntu,
+              Fedora, RHEL, Arch, Alpine and Void.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Read the README</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" aria-labelledby="ai-title">
+      <div class="container">
+        <p class="kicker">/* how I work with AI */</p>
+        <h2 id="ai-title">How I work with AI</h2>
+        <p>
+          I mostly prefer CLI and TUI coding agents: Claude Code, OpenCode, Codex TUI and
+          DeepSeek Harness are the ones I reach for first, and I keep a few others in
+          rotation. If a job genuinely works better in a graphical tool, I am just as
+          comfortable in IDE-based agents such as the OpenCode IDE, Claude Cowork and the
+          Codex IDE. The tool matters less than the process around it. I write the
+          requirements first — what the thing must do, what it must never do — and then I
+          review what the agent produces, run it, test it and debug it until it actually
+          matches the spec. Only when it survives that do I call it stable.
+        </p>
+        <p>
+          That loop is the whole reason the projects on this page exist. Agents write a
+          lot of my code; correctness, taste and the final call are mine. I would rather
+          show you a repo marked "in development" that does what its README says than a
+          finished-looking page about software nobody tested.
+        </p>
+        <ol class="steps">
+          <li><strong>Requirements</strong> I write the spec myself, before any agent touches code.</li>
+          <li><strong>Review</strong> Every change the agent makes gets read, not assumed.</li>
+          <li><strong>Test</strong> The output is run and exercised — does it build, does it behave?</li>
+          <li><strong>Verify</strong> Only what survives review, tests and debugging gets called stable.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="kicker">/* skills I have actually used */</p>
+        <h2 id="skills-title">Skills I have actually used</h2>
+        <p class="section-lede">
+          No skill on this page is aspirational — each one points at the public repos it
+          was used in.
+        </p>
+        <ul class="skill-grid">
+          <li><span class="skill-name">C</span>
+            <span class="skill-evidence">The core language of FDK, Reverie-Engine, Vantage, Eventide, Rivulet, Aqueduct, UNI and Dead Arrival.</span></li>
+          <li><span class="skill-name">Rust</span>
+            <span class="skill-evidence">VoidDream (Ratatui TUI), LumenWM (Smithay compositor) and NovaDream (GTK4 launcher).</span></li>
+          <li><span class="skill-name">Shell</span>
+            <span class="skill-evidence">Installer scripts, ISO build tooling and the Faded Dream dotfiles.</span></li>
+          <li><span class="skill-name">Linux</span>
+            <span class="skill-evidence">Every project here targets Linux — compositors, desktop environments, packaging across many distros.</span></li>
+          <li><span class="skill-name">Wayland &amp; Xorg</span>
+            <span class="skill-evidence">Hand-written X11/Wayland wire protocol (Reverie), native Wayland compositors (Vantage, LumenWM), XWayland integration.</span></li>
+          <li><span class="skill-name">Git &amp; GitHub</span>
+            <span class="skill-evidence">Five organizations, releases with cross-distro packages, Actions-based CI.</span></li>
+          <li><span class="skill-name">Python</span>
+            <span class="skill-evidence">Tooling across the repos: asset generators, wire-format probes, the dotfiles setup GUI.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="kicker">/* contact */</p>
+        <h2 id="contact-title">Contact</h2>
+        <p>
+          I am open to remote junior developer roles — web, backend or systems — based in
+          Romania. If you are hiring, or you want to talk about FDK, UNI or anything else
+          I build, write to me. I answer my mail.
+        </p>
+        <ul class="contact-list">
+          <li><a class="btn btn-solid" href="mailto:FemBoyGamerTechGuyWork1@proton.me">FemBoyGamerTechGuyWork1@proton.me</a></li>
+          <li><a class="btn btn-ghost" href="https://github.com/FemBoyGamerTechGuy">github.com/FemBoyGamerTechGuy ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>This site is plain HTML, CSS and JavaScript — no build step, no cookies, no trackers, no analytics.</p>
+      <p>Last updated 7 December 2026 · <a href="https://github.com/FemBoyGamerTechGuy/Portfolio">source</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ro" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FemBoyGamerTechGuy — dezvoltator junior (România)</title>
+  <meta name="description" content="FemBoyGamerTechGuy — dezvoltator junior din România, construiesc software pentru desktopul Linux în C și Rust, caut poziții remote la nivel junior pe web, backend sau sisteme.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f6fb" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="alternate" hreflang="en" href="../">
+  <link rel="alternate" hreflang="ro" href="./">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Sari la conținut</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#top">FemBoyGamerTechGuy</a>
+      <nav class="site-nav" aria-label="Secțiunile paginii">
+        <ul>
+          <li><a href="#work">În lucru</a></li>
+          <li><a href="#orgs">Organizații</a></li>
+          <li><a href="#projects">Prezentate</a></li>
+          <li><a href="#ai">Cum lucrez</a></li>
+          <li><a href="#skills">Competențe</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="controls">
+        <a class="lang-link" href="../" lang="en" hreflang="en" aria-label="Switch to the English version">EN</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero-prompt">~ $ ./build_portfolio --open-to-work<span class="caret" aria-hidden="true"></span></p>
+        <h1 id="hero-title">FemBoyGamerTechGuy</h1>
+        <p class="lede">
+          Dezvoltator junior din România, caut poziții remote la nivel junior pe web,
+          backend sau sisteme. Construiesc software pentru desktopul Linux în C și Rust,
+          și sunt foarte bun la a construi software cu agenți de programare cu AI: eu
+          scriu cerințele, apoi verific, testez și depanez tot ce produc agenții înainte
+          să declar ceva stabil. Acest proces e felul în care a fost construit software-ul
+          din cele cinci organizații GitHub ale mele.
+        </p>
+        <ul class="hero-badges">
+          <li class="badge"><span class="dot dot-blue" aria-hidden="true"></span>România</li>
+          <li class="badge"><span class="dot" aria-hidden="true"></span>Deschis la roluri remote junior</li>
+          <li class="badge"><span class="dot dot-accent" aria-hidden="true"></span>C · Rust · Linux</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="mailto:FemBoyGamerTechGuyWork1@proton.me">Scrie-mi</a>
+          <a class="btn btn-ghost" href="https://github.com/FemBoyGamerTechGuy">Profil GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <div class="container">
+        <p class="kicker">/* currently working on */</p>
+        <h2 id="work-title">La ce lucrez acum</h2>
+        <p class="section-lede">
+          Două proiecte publice, ambele în dezvoltare activă. Niciunul nu e gata, iar
+          niciunul nu e declarat stabil încă — exact cum trebuie.
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/FDK">FDK</a>
+              <span class="chip chip-dev">În dezvoltare</span></h3>
+            <p>
+              Faded Dream Toolkit: un toolkit GUI nativ pentru desktopul Linux, scris în C
+              pur ca alternativă de la zero la GTK și Qt. O singură bibliotecă, dependențe
+              minimale — pe X11 îi trebuie doar <code>libX11</code>, pe Wayland încarcă la
+              rulare <code>libwayland-client</code>. Ferestrele, bucla de evenimente și un
+              randator 2D pe CPU funcționează deja, cu exemple rulabile care acoperă text,
+              clipboard, teme, internaționalizare și accesibilitate.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/FDK">Vezi repoul</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">UNI — Universal-Installer</a>
+              <span class="chip chip-dev">În dezvoltare</span></h3>
+            <p>
+              Instalatorul meu universal pentru Linux: un asistent GTK4 în stilul
+              Calamares, neutru față de distribuție, care vizează instalarea Fedora,
+              Debian, Arch, Artix, Devuan și Void de pe un singur ISO, trăgând pachetele
+              din oglinzile proprii ale fiecărei distribuții la momentul instalării.
+              Flux ghidat pe tot ecranul, script de construire ISO hibrid BIOS+UEFI și
+              instalări neatendite dintr-un fișier de configurare exportat.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">Vezi repoul</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="orgs" aria-labelledby="orgs-title">
+      <div class="container">
+        <p class="kicker">/* five github organizations */</p>
+        <h2 id="orgs-title">Cele cinci organizații GitHub ale mele</h2>
+        <p class="section-lede">
+          Fiecare repou de mai jos e public astăzi, iar fiecare stare e cea sinceră. Unde
+          un proiect e doar un plan sau un placeholder, se spune asta explicit.
+        </p>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/orgs/Faded-Dream-Project/repositories">Faded Dream Project</a></h3>
+            <span class="org-role">organizația mea principală — software desktop Linux în C și Rust</span>
+          </div>
+          <p class="org-desc"> Nouă repouri publice, de la un toolkit GUI până la un mediu desktop.</p>
+          <ul class="repo-list">
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/FDK">FDK</a>
+              <span class="repo-desc">Toolkit GUI nativ pentru desktopul Linux în C pur — fără GTK, fără Qt. O bibliotecă cu dependențe minimale; backenduri X11 și Wayland.</span>
+              <span class="chip chip-dev">În dezvoltare</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/VoidDream">VoidDream</a>
+              <span class="repo-desc">Manager de fișiere TUI în Rust cu Ratatui, controlat din tastatură: trei panouri, taburi, căutare fuzzy, previzualizări, 21 de teme, 12 limbi.</span>
+              <span class="chip chip-ok">Aproape gata · în pauză</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
+              <span class="repo-desc">Motor de wallpaper animat în C pur cu propriul format de scene .rev — scene interactive pe desktop, protocolul X11/Wayland scris de mână.</span>
+              <span class="chip chip-ok">v0.1.0 lansat</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Vantage">Vantage</a>
+              <span class="repo-desc">Mediu desktop Linux în C pur: compozitor Wayland nativ plus backend X11, manager de ferestre, panou și setări proprii — fără systemd sau D-Bus obligatoriu.</span>
+              <span class="chip chip-dev">În dezvoltare</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Eventide">Eventide</a>
+              <span class="repo-desc">Bară de status personalizabilă pentru Wayland și Xorg/XLibre, în C, construită pe FDK — un singur fișier de configurare plus un sistem de pluginuri cu meniuri dropdown.</span>
+              <span class="chip chip-early">Stadiu timpuriu</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/LumenWM">LumenWM</a>
+              <span class="repo-desc">Compozitor Wayland cu tiling și ferestre plutitoare, în Rust pe Smithay, configurat dintr-un singur fișier TOML.</span>
+              <span class="chip chip-early">Dezvoltare timpurie</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Orchard">Orchard</a>
+              <span class="repo-desc">Un mediu desktop făcut de utilizatori, pentru utilizatori — repoul e momentan un placeholder, nimic concret încă.</span>
+              <span class="chip chip-plan">Planificat</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/Faded-Dream-dotfiles">Faded-Dream-dotfiles</a>
+              <span class="repo-desc">Configurație Hyprland rafinată și modulară, testată pe Arch și Artix, cu GUI de configurare la prima pornire — folosibilă zilnic astăzi, o refacere mare în curs.</span>
+              <span class="chip chip-dev">Refacere în curs</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Project/NovaDream">NovaDream</a>
+              <span class="repo-desc">Lansator de jocuri pentru Linux în Rust și GTK4: bibliotecă unificată peste Epic, GOG, Steam, Itch.io și jocuri locale, suport Wine/Proton, tray de sistem.</span>
+              <span class="chip chip-dev">În dezvoltare</span></li>
+          </ul>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Faded-Dream-AI-Project">Faded Dream AI Project</a></h3>
+            <span class="org-role">modele mari pe hardware mic</span>
+          </div>
+          <p class="org-desc">Motoare în C care transmit memoria LLM-urilor strat cu strat, ca modelele uriașe să ruleze și să se antreneze pe mașini care nu au fost gândite pentru asta.</p>
+          <ul class="repo-list">
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-AI-Project/Rivulet">Rivulet</a>
+              <span class="repo-desc">Motor de inferență în C17 pur: transmite greutățile GGUF strat cu strat printr-un buget mic de RAM/VRAM, ca modele uriașe să încapă în câteva sute de MiB. Verificat contra llama.cpp; MIT.</span>
+              <span class="chip chip-dev">În dezvoltare</span></li>
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-AI-Project/Aqueduct">Aqueduct</a>
+              <span class="repo-desc">Antrenare, fine-tuning și RL în C99 pur cu Vulkan compute: transmite greutăți, gradienți și starea optimizatorului strat cu strat printr-un buget mic. Fără CUDA, fără vendor lock-in; MIT.</span>
+              <span class="chip chip-dev">În dezvoltare</span></li>
+          </ul>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Faded-Dream-Games-Project">Faded Dream Games Project</a></h3>
+            <span class="org-role">jocuri, fără engine, fără wrappers</span>
+          </div>
+          <p class="org-desc">Jocuri scrise pe calea grea — C pur peste biblioteci mici și cinstite.</p>
+          <ul class="repo-list">
+            <li><a class="repo-name" href="https://github.com/Faded-Dream-Games-Project/Dead-Arrival">Dead Arrival</a>
+              <span class="repo-desc">FPS de supraviețuire cu zombie pe ture în C99 pur cu raylib: hărți și arme data-driven, hoarde cu pathfinding BFS, asseturi procedurale; MIT.</span>
+              <span class="chip chip-dev">În dezvoltare</span></li>
+          </ul>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Faded-Dream-OS-Project">Faded Dream OS Project</a></h3>
+            <span class="org-role">țelul pe termen lung</span>
+          </div>
+          <p class="org-desc">
+            Niciun repou public încă — acesta e în stadiu timpuriu și planificat. Țelul e
+            un sistem de operare complet construit de la zero: propriul kernel, propriile
+            utilitare de bază, tot restul la fel, ca tot sistemul să fie munca mea. Spun
+            asta cinstit: astăzi nu există nimic de descărcat. E vârful spre care tind.
+          </p>
+          <p class="org-empty"><span class="chip chip-plan">Planificat</span>&nbsp; niciun repou public încă</p>
+        </article>
+
+        <article class="org">
+          <div class="org-head">
+            <h3><a href="https://github.com/Okular-Project">Okular Project</a></h3>
+            <span class="org-role">un limbaj de construit</span>
+          </div>
+          <p class="org-desc">
+            Stadiu timpuriu / planificat. Okular e un limbaj de programare pe care intenționez
+            să-l construiesc — organizația există, repourile încă nu. Când designul va
+            începe, aici va apărea.
+          </p>
+          <p class="org-empty"><span class="chip chip-plan">Planificat</span>&nbsp; niciun repou public încă</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="kicker">/* featured work */</p>
+        <h2 id="projects-title">Proiecte prezentate</h2>
+        <p class="section-lede">
+          O privire mai atentă asupra a cinci dintre ele. Descrierile vin din README-ul
+          fiecărui proiect, iar badge-urile de stare spun exact unde se află fiecare.
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/FDK">FDK</a>
+              <span class="chip chip-dev">În dezvoltare</span></h3>
+            <p>
+              Un toolkit GUI pentru aplicații și software, construit cu dependențe
+              minimale. FDK e o singură bibliotecă în C pur: deschizi o fereastră,
+              reacționezi la input și randezi o interfață pe X11 și Wayland astăzi, cu
+              Windows și macOS planificate ca ultimele platforme. Regula de design: leagă
+              FDK și aplicația ta merge — fără avalanșă de dependențe, fără GTK, fără Qt.
+              Exemplele acoperă deja randarea textului, clipboardul, cursoarele, o galerie
+              de widgeturi, metode de input, internaționalizarea și accesibilitatea.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/FDK">Citește README-ul</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">UNI</a>
+              <span class="chip chip-dev">În dezvoltare</span></h3>
+            <p>
+              Un instalator universal pentru Linux în C și GTK4. Un singur asistent, un
+              singur ISO, șase distribuții țintă — Fedora, Debian, Arch, Artix, Devuan și
+              Void — cu pachete trase din oglinzile proprii ale fiecărei distribuții la
+              momentul instalării. Alegeri de bootloader conștiente de firmware, treisprezece
+              medii desktop cu estimări de RAM, repozitorii opționale adaptate pe
+              distribuție și un CLI neatendent care reia un configurare exportată.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/FemBoyGamerTechGuy/Universal-Installer">Citește README-ul</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/VoidDream">VoidDream</a>
+              <span class="chip chip-ok">Aproape gata · în pauză</span></h3>
+            <p>
+              Un manager de fișiere TUI controlat din tastatură, în Rust cu Ratatui.
+              Aranjament cu trei panouri, navigare cu taburi multiple, căutare fuzzy cu
+              rezultate live, previzualizări de imagini și video, extragere nativă de
+              arhive, manager de drive-uri și telefoane, 21 de teme incluse și 12 limbi
+              pentru interfață. Dezvoltarea e temporar în pauză în timp ce FDK și UNI primesc
+              atenția mea — corecturile de bug continuă să apară.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/VoidDream">Citește README-ul</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-AI-Project/Rivulet">Rivulet</a>
+              <span class="chip chip-dev">În dezvoltare</span></h3>
+            <p>
+              Un motor de inferență pentru mașini care nu ar trebui să poată rula modele
+              mari moderne, dar pot. În loc să încarce un model întreg în memorie, Rivulet
+              transmite greutățile GGUF strat cu strat printr-un buget mic, ca un model de
+              0.5B să ruleze în câteva sute de MiB de RAM — README-ul său raportează un RSS
+              de vârf de 418 MiB cu un inel rezident de un strat, verificat contra
+              llama.cpp ca oracol de referință. C17 pur, offtload Vulkan opțional, licență MIT.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-AI-Project/Rivulet">Citește README-ul</a></p>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/Faded-Dream-Project/Reverie-Engine">Reverie-Engine</a>
+              <span class="chip chip-ok">v0.1.0 lansat</span></h3>
+            <p>
+              Un motor de wallpaper animat și interactiv în C pur — și prima mea lansare
+              publică. Ferestre reale pe desktop, în spatele icoanelor, scene la frame rate
+              complet într-un format .rev editabil de mână, un lanț de randare de la Vulkan
+              compute până la propriul motor pe CPU — și o listă de dependențe de unu: totul,
+              de la protocolul fir X11/Wayland până la codec-ul PNG, e construit înăuntru.
+              Există pachete pentru Debian, Ubuntu, Fedora, RHEL, Arch, Alpine și Void.
+            </p>
+            <p class="card-foot"><a class="card-link" href="https://github.com/Faded-Dream-Project/Reverie-Engine">Citește README-ul</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" aria-labelledby="ai-title">
+      <div class="container">
+        <p class="kicker">/* how I work with AI */</p>
+        <h2 id="ai-title">Cum lucrez cu AI</h2>
+        <p>
+          Prefer în principal agenții de programare CLI și TUI: Claude Code, OpenCode,
+          Codex TUI și DeepSeek Harness sunt primele la care ajung, și mai țin câteva
+          altele în rotație. Dacă o lucrare merge mai bine într-o unealtă grafică, sunt la
+          fel de confortabil în agenții de tip IDE precum OpenCode IDE, Claude Cowork și
+          Codex IDE. Unelta contează mai puțin decât procesul din jur. Îmi scriu cerințele
+          mai întâi — ce trebuie să facă, ce nu are voie să facă — și apoi verific ce
+          produce agentul, îl rulez, îl testez și îl depanez până chiar se comportă ca în
+          specificație. Abia când trece de asta îl declar stabil.
+        </p>
+        <p>
+          Această buclă e întregul motiv pentru care există proiectele de pe pagina asta.
+          Agenții scriu o parte mare din codul meu; corectitudinea, gustul și decizia
+          finală sunt ale mele. Prefer să-ți arăt un repou marcat „în dezvoltare" care
+          face ce spune README-ul său, decât o pagină cu aspect finit despre software pe
+          care nimeni nu l-a testat.
+        </p>
+        <ol class="steps">
+          <li><strong>Cerințe</strong> Scriu specificația eu, înainte să atingă vreun agent codul.</li>
+          <li><strong>Verificare</strong> Fiecare modificare făcută de agent e citită, nu presupusă.</li>
+          <li><strong>Testare</strong> Rezultatul e rulat și exercitat — compilează? se comportă corect?</li>
+          <li><strong>Confirmare</strong> Doar ce supraviețuiește verificării, testelor și depanării e declarat stabil.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="kicker">/* skills I have actually used */</p>
+        <h2 id="skills-title">Competențe pe care le-am folosit cu adevărat</h2>
+        <p class="section-lede">
+          Nicio competență de pe pagina asta nu e aspirațională — fiecare indică repourile
+          publice în care a fost folosită.
+        </p>
+        <ul class="skill-grid">
+          <li><span class="skill-name">C</span>
+            <span class="skill-evidence">Limbajul de bază din FDK, Reverie-Engine, Vantage, Eventide, Rivulet, Aqueduct, UNI și Dead Arrival.</span></li>
+          <li><span class="skill-name">Rust</span>
+            <span class="skill-evidence">VoidDream (TUI cu Ratatui), LumenWM (compozitor pe Smithay) și NovaDream (lansator GTK4).</span></li>
+          <li><span class="skill-name">Shell</span>
+            <span class="skill-evidence">Scripturi de instalare, uneltele de construire ISO și Faded Dream dotfiles.</span></li>
+          <li><span class="skill-name">Linux</span>
+            <span class="skill-evidence">Toate proiectele de aici țintesc Linux — compozitoare, medii desktop, pachete pentru multe distribuții.</span></li>
+          <li><span class="skill-name">Wayland &amp; Xorg</span>
+            <span class="skill-evidence">Protocolul X11/Wayland scris de mână (Reverie), compozitoare Wayland native (Vantage, LumenWM), integrare XWayland.</span></li>
+          <li><span class="skill-name">Git &amp; GitHub</span>
+            <span class="skill-evidence">Cinci organizații, lansări cu pachete cross-distro, CI bazat pe Actions.</span></li>
+          <li><span class="skill-name">Python</span>
+            <span class="skill-evidence">Unelte în repouri: generatoare de asseturi, sonde de wire-format, GUI-ul de configurare al dotfiles.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="kicker">/* contact */</p>
+        <h2 id="contact-title">Contact</h2>
+        <p>
+          Sunt deschis la roluri remote de dezvoltator junior — web, backend sau sisteme —
+          din România. Dacă angajezi, sau vrei să vorbești despre FDK, UNI sau orice altceva
+          ce construiesc, scrie-mi. Îmi răspund la mail.
+        </p>
+        <ul class="contact-list">
+          <li><a class="btn btn-solid" href="mailto:FemBoyGamerTechGuyWork1@proton.me">FemBoyGamerTechGuyWork1@proton.me</a></li>
+          <li><a class="btn btn-ghost" href="https://github.com/FemBoyGamerTechGuy">github.com/FemBoyGamerTechGuy ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Acest site e HTML, CSS și JavaScript pur — fără build, fără cookie-uri, fără trackere, fără analytics.</p>
+      <p>Actualizat la 7 decembrie 2026 · <a href="https://github.com/FemBoyGamerTechGuy/Portfolio">sursă</a></p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
