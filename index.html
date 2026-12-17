@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FemBoyGamerTechGuy — junior developer (Romania)</title>
-  <meta name="description" content="FemBoyGamerTechGuy — a junior developer in Romania building desktop software for Linux and Windows in C and Rust, looking for remote junior roles in web, backend, systems or desktop software.">
+  <title>FemBoyGamerTechGuy | Manual software testing portfolio</title>
+  <meta name="description" content="Manual software testing portfolio from Romania, with independent projects and testing on Linux, Windows, Android, Firefox and Chromium.">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f6fb" media="(prefers-color-scheme: light)">
@@ -56,18 +56,15 @@
         <p class="hero-prompt">~ $ ./build_portfolio --open-to-work<span class="caret" aria-hidden="true"></span></p>
         <h1 id="hero-title">FemBoyGamerTechGuy</h1>
         <p class="lede">
-          Junior developer based in Romania, looking for remote junior roles in software
-          development — web, backend, systems or desktop. I build desktop software for
-          Linux and Windows in C and Rust — real PC software, not just web apps — and I
-          am very good at building software with AI coding agents: I write the
-          requirements, then review, test and debug everything the agents produce before
-          I call any of it stable. That process is how software across my five GitHub
-          organizations got built.
+          I'm an independent software tester based in Romania with around one year of
+          hands-on experience. I test how software behaves from a user's point of view
+          and verify AI-generated changes before I call a release ready. I'm open to
+          remote roles in manual QA, product testing and software support.
         </p>
         <ul class="hero-badges">
           <li class="badge"><span class="dot dot-blue" aria-hidden="true"></span>Romania</li>
           <li class="badge"><span class="dot" aria-hidden="true"></span>Open to remote junior roles</li>
-          <li class="badge"><span class="dot dot-accent" aria-hidden="true"></span>C · Rust · Linux · Windows</li>
+          <li class="badge"><span class="dot dot-accent" aria-hidden="true"></span>Manual QA · Testing · Software support</li>
         </ul>
         <div class="btn-row">
           <a class="btn btn-solid" href="mailto:FemBoyGamerTechGuyWork1@proton.me">Email me</a>
@@ -301,25 +298,18 @@
         <p class="kicker">/* how I work with AI */</p>
         <h2 id="ai-title">How I work with AI</h2>
         <p>
-          I mostly prefer CLI and TUI coding agents: Claude Code, OpenCode, Codex TUI and
-          DeepSeek Harness are the ones I reach for first, and I keep a few others in
-          rotation. If a job genuinely works better in a graphical tool, I am just as
-          comfortable in IDE-based agents such as the OpenCode IDE, Claude Cowork and the
-          Codex IDE. The tool matters less than the process around it. I write the
-          requirements first — what the thing must do, what it must never do — and then I
-          review what the agent produces, run it, test it and debug it until it actually
-          matches the spec. Only when it survives that do I call it stable.
+          In my own projects, I define what should happen, use AI tools to help implement
+          changes, and run the result myself. I compare what happens on screen with what
+          I expected and retest after changes before deciding whether a release is ready.
         </p>
         <p>
-          That loop is the whole reason the projects on this page exist. Agents write a
-          lot of my code; correctness, taste and the final call are mine. I would rather
-          show you a repo marked "in development" that does what its README says than a
-          finished-looking page about software nobody tested.
+          For example, I’ve tested Lingua, my Linux installer, in virtual machines. I keep
+          it marked as in development while testing on physical disks is still pending.
         </p>
         <ol class="steps">
-          <li><strong>Requirements</strong> I write the spec myself, before any agent touches code.</li>
-          <li><strong>Review</strong> Every change the agent makes gets read, not assumed.</li>
-          <li><strong>Test</strong> The output is run and exercised — does it build, does it behave?</li>
+          <li><strong>Requirements</strong> I write down what the software should do.</li>
+          <li><strong>Review</strong> I review proposed changes against the requirements.</li>
+          <li><strong>Test</strong> I run the software and check the actual behavior.</li>
           <li><strong>Verify</strong> Only what survives review, tests and debugging gets called stable.</li>
         </ol>
       </div>
@@ -327,57 +317,21 @@
 
     <section id="skills" aria-labelledby="skills-title">
       <div class="container">
-        <p class="kicker">/* languages and skills */</p>
-        <h2 id="skills-title">Languages and skills</h2>
-        <p class="section-lede">
-          Two honest lists: what I use hands-on in my own public projects, and what I
-          can work with when a project calls for it.
-        </p>
-        <h3 class="skill-group-title">Hands-on in my projects</h3>
+        <h2 id="skills-title">Testing skills and devices</h2>
         <ul class="skill-grid">
-          <li><span class="skill-name">C</span>
-            <span class="skill-evidence">The core language of FDK, Reverie-Engine, Vantage, Eventide, Rivulet, Aqueduct, Lingua and Dead Arrival.</span></li>
-          <li><span class="skill-name">Rust</span>
-            <span class="skill-evidence">VoidDream (Ratatui TUI), LumenWM (Smithay compositor) and NovaDream (GTK4 launcher).</span></li>
-          <li><span class="skill-name">Shell</span>
-            <span class="skill-evidence">Installer scripts, ISO build tooling and the Faded Dream dotfiles.</span></li>
-          <li><span class="skill-name">Linux</span>
-            <span class="skill-evidence">Every project here targets Linux — compositors, desktop environments, packaging across many distros.</span></li>
-          <li><span class="skill-name">Wayland &amp; Xorg</span>
-            <span class="skill-evidence">Hand-written X11/Wayland wire protocol (Reverie), native Wayland compositors (Vantage, LumenWM), XWayland integration.</span></li>
-          <li><span class="skill-name">Git &amp; GitHub</span>
-            <span class="skill-evidence">Five organizations with public repos, Actions-based CI and tagged version history.</span></li>
+          <li><span class="skill-name">Manual testing</span>
+            <span class="skill-evidence">Checking expected behavior, retesting fixes and verifying changes before release.</span></li>
+          <li><span class="skill-name">Desktop</span>
+            <span class="skill-evidence">PC testing on Linux and Windows, with virtual machines for installer testing.</span></li>
+          <li><span class="skill-name">Mobile</span>
+            <span class="skill-evidence">Android phone and tablet.</span></li>
+          <li><span class="skill-name">Web</span>
+            <span class="skill-evidence">Firefox and Chromium.</span></li>
+          <li><span class="skill-name">AI-assisted projects</span>
+            <span class="skill-evidence">Writing requirements and personally validating AI-generated changes in projects that use C, Rust and shell scripts.</span></li>
+          <li><span class="skill-name">GitHub</span>
+            <span class="skill-evidence">Public repositories, release history and GitHub Actions checks.</span></li>
         </ul>
-        <h3 class="skill-group-title">I can work with</h3>
-        <ul class="skill-grid">
-          <li><span class="skill-name">C++</span></li>
-          <li><span class="skill-name">C#</span></li>
-          <li><span class="skill-name">Java</span></li>
-          <li><span class="skill-name">Kotlin</span></li>
-          <li><span class="skill-name">Swift</span></li>
-          <li><span class="skill-name">Dart</span></li>
-          <li><span class="skill-name">Go</span></li>
-          <li><span class="skill-name">Python</span></li>
-          <li><span class="skill-name">Lua</span></li>
-          <li><span class="skill-name">Zig</span></li>
-          <li><span class="skill-name">TypeScript</span></li>
-          <li><span class="skill-name">JavaScript</span></li>
-          <li><span class="skill-name">Node.js</span></li>
-          <li><span class="skill-name">PHP</span></li>
-          <li><span class="skill-name">Ruby</span></li>
-          <li><span class="skill-name">SQL</span></li>
-          <li><span class="skill-name">React</span></li>
-          <li><span class="skill-name">Vue</span></li>
-          <li><span class="skill-name">Flutter</span></li>
-        </ul>
-        <p>
-          With AI coding agents I can work in any of the languages above — or any other
-          popular language a project calls for: I write the requirements, the agent
-          drafts the code, and I review, test and debug the result before anything is
-          called stable. I am not an expert in any of these languages. Python is also
-          used hands-on in my repos — asset generators, wire-format probes, the dotfiles
-          setup GUI — and the loop above is what makes the result trustworthy.
-        </p>
       </div>
     </section>
 
@@ -386,10 +340,8 @@
         <p class="kicker">/* contact */</p>
         <h2 id="contact-title">Contact</h2>
         <p>
-          I am open to remote junior developer roles — web, backend, systems or desktop
-          software — based in Romania. If you are hiring, or you want to talk about FDK,
-          Lingua or anything else
-          I build, write to me. I answer my mail.
+          I'm available for remote manual QA, product testing and software support roles
+          from Romania. For work inquiries or questions about my projects, email me.
         </p>
         <ul class="contact-list">
           <li><a class="btn btn-solid" href="mailto:FemBoyGamerTechGuyWork1@proton.me">FemBoyGamerTechGuyWork1@proton.me</a></li>
@@ -402,7 +354,7 @@
   <footer class="site-footer">
     <div class="container">
       <p>This site is plain HTML, CSS and JavaScript — no build step, no cookies, no trackers, no analytics.</p>
-      <p>Last updated 7 December 2026 · <a href="https://github.com/FemBoyGamerTechGuy/Portfolio">source</a></p>
+      <p>Last updated 17 December 2026 · <a href="https://github.com/FemBoyGamerTechGuy/Portfolio">source</a></p>
     </div>
   </footer>
 
